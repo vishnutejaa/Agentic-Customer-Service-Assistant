@@ -1,0 +1,97 @@
+# Environment variables
+.env
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE specific files
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Logs
+*.log
+*.sh
+
+# Local development settings
+.DS_Store
+Thumbs.db
+
+# Test coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Sensitive data files
+call_schedule.json
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Local configuration files
+config.local.py
+settings.local.py
+
+# Runtime files
+*.pid
+*.lock
+
+# Development and backup files
+suneel-version.py
+a_copy.py
+run.txt
+
+timezone_example.py
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.swp
+*~
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Environment and virtual environments
+.env
+.env.local
+.env.*.local
+venv/
+env/
+ENV/
+
+# IDE specific
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Logs
+*.log
+
+ SCHEDULER_SETUP.md

@@ -1,0 +1,19 @@
+{
+  "calls": [
+    {
+      "phone_number": "1234566666",
+      "scheduled_time": "2025-07-07 09:57",
+      "call_name": "Morning Call - Customer Follow-up"
+    },
+    {
+      "phone_number": "1234566666",
+      "scheduled_time": "2025-07-07 09:58",
+      "call_name": "Afternoon Call - Sales Outreach"
+    },
+    {
+      "phone_number": "+1234566666",
+      "scheduled_time": "2025-07-07 09:58",
+      "call_name": "New Year's Eve Call"
+    }
+  ]
+} 

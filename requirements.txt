@@ -1,0 +1,22 @@
+vapi-python
+openai
+python-dotenv
+twilio
+schedule
+pytz
+# Old dependencies for existing voice_agent_con.py
+# vapi (if using the older vapi package)
+
+# Email functionality (built-in modules, no need to install)
+# smtplib
+# email.mime.text
+# email.mime.multipart
+
+# Built-in modules (no need to install)
+# time
+# re
+# json
+# typing
+# os
+# threading
+# datetime 
